@@ -1,0 +1,13 @@
+{
+  "_format": "hh3-artifact-1",
+  "contractName": "Constants",
+  "sourceName": "contracts/libraries/Constants.sol",
+  "abi": [],
+  "bytecode": "0x6080806040523460175760399081601c823930815050f35b5f80fdfe5f80fdfea2646970667358221220d2905424dc92f85ccb77686123b07796e3e30abc2b5546ab6452b95693ffb30e64736f6c634300081c0033",
+  "deployedBytecode": "0x5f80fdfea2646970667358221220d2905424dc92f85ccb77686123b07796e3e30abc2b5546ab6452b95693ffb30e64736f6c634300081c0033",
+  "linkReferences": {},
+  "deployedLinkReferences": {},
+  "immutableReferences": {},
+  "inputSourceName": "project/contracts/libraries/Constants.sol",
+  "buildInfoId": "solc-0_8_28-de1bfa333eb237da4de584909e1869fa24b7e854"
+}

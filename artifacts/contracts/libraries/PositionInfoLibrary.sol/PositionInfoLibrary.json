@@ -1,0 +1,13 @@
+{
+  "_format": "hh3-artifact-1",
+  "contractName": "PositionInfoLibrary",
+  "sourceName": "contracts/libraries/PositionInfoLibrary.sol",
+  "abi": [],
+  "bytecode": "0x6080806040523460175760399081601c823930815050f35b5f80fdfe5f80fdfea264697066735822122052bc521a6106d976f3243b91c5df7bdfab42003d0bcb6e2a0a8b9669cb8be10f64736f6c634300081c0033",
+  "deployedBytecode": "0x5f80fdfea264697066735822122052bc521a6106d976f3243b91c5df7bdfab42003d0bcb6e2a0a8b9669cb8be10f64736f6c634300081c0033",
+  "linkReferences": {},
+  "deployedLinkReferences": {},
+  "immutableReferences": {},
+  "inputSourceName": "project/contracts/libraries/PositionInfoLibrary.sol",
+  "buildInfoId": "solc-0_8_28-de1bfa333eb237da4de584909e1869fa24b7e854"
+}

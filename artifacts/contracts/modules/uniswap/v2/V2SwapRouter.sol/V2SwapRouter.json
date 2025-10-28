@@ -1,0 +1,44 @@
+{
+  "_format": "hh3-artifact-1",
+  "contractName": "V2SwapRouter",
+  "sourceName": "contracts/modules/uniswap/v2/V2SwapRouter.sol",
+  "abi": [
+    {
+      "inputs": [],
+      "name": "FromAddressIsNotOwner",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "InsufficientETH",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "InsufficientToken",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "V2InvalidPath",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "V2TooLittleReceived",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "V2TooMuchRequested",
+      "type": "error"
+    }
+  ],
+  "bytecode": "0x",
+  "deployedBytecode": "0x",
+  "linkReferences": {},
+  "deployedLinkReferences": {},
+  "immutableReferences": {},
+  "inputSourceName": "project/contracts/modules/uniswap/v2/V2SwapRouter.sol",
+  "buildInfoId": "solc-0_8_28-de1bfa333eb237da4de584909e1869fa24b7e854"
+}

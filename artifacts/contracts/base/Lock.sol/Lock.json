@@ -1,0 +1,19 @@
+{
+  "_format": "hh3-artifact-1",
+  "contractName": "Lock",
+  "sourceName": "contracts/base/Lock.sol",
+  "abi": [
+    {
+      "inputs": [],
+      "name": "ContractLocked",
+      "type": "error"
+    }
+  ],
+  "bytecode": "0x608080604052346013576039908160188239f35b5f80fdfe5f80fdfea2646970667358221220fe7da3492f72c406c027a837b08c17e5913b0bfbf7a641f4deaf1e353b7b0bfd64736f6c634300081c0033",
+  "deployedBytecode": "0x5f80fdfea2646970667358221220fe7da3492f72c406c027a837b08c17e5913b0bfbf7a641f4deaf1e353b7b0bfd64736f6c634300081c0033",
+  "linkReferences": {},
+  "deployedLinkReferences": {},
+  "immutableReferences": {},
+  "inputSourceName": "project/contracts/base/Lock.sol",
+  "buildInfoId": "solc-0_8_28-de1bfa333eb237da4de584909e1869fa24b7e854"
+}

@@ -1,0 +1,19 @@
+{
+  "_format": "hh3-artifact-1",
+  "contractName": "SafeCast160",
+  "sourceName": "contracts/libraries/SafeCast160.sol",
+  "abi": [
+    {
+      "inputs": [],
+      "name": "UnsafeCast",
+      "type": "error"
+    }
+  ],
+  "bytecode": "0x6080806040523460175760399081601c823930815050f35b5f80fdfe5f80fdfea26469706673582212200875e13bd1114fe7f71f90c3ac693ada2c39e613983797219f5d4e195113e6ad64736f6c634300081c0033",
+  "deployedBytecode": "0x5f80fdfea26469706673582212200875e13bd1114fe7f71f90c3ac693ada2c39e613983797219f5d4e195113e6ad64736f6c634300081c0033",
+  "linkReferences": {},
+  "deployedLinkReferences": {},
+  "immutableReferences": {},
+  "inputSourceName": "project/contracts/libraries/SafeCast160.sol",
+  "buildInfoId": "solc-0_8_28-de1bfa333eb237da4de584909e1869fa24b7e854"
+}

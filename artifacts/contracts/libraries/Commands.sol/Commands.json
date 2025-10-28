@@ -1,0 +1,13 @@
+{
+  "_format": "hh3-artifact-1",
+  "contractName": "Commands",
+  "sourceName": "contracts/libraries/Commands.sol",
+  "abi": [],
+  "bytecode": "0x6080806040523460175760399081601c823930815050f35b5f80fdfe5f80fdfea264697066735822122066a767ff4bb3180d019eae1c3097077429c025f9d071d9140123db50ddf61e6764736f6c634300081c0033",
+  "deployedBytecode": "0x5f80fdfea264697066735822122066a767ff4bb3180d019eae1c3097077429c025f9d071d9140123db50ddf61e6764736f6c634300081c0033",
+  "linkReferences": {},
+  "deployedLinkReferences": {},
+  "immutableReferences": {},
+  "inputSourceName": "project/contracts/libraries/Commands.sol",
+  "buildInfoId": "solc-0_8_28-de1bfa333eb237da4de584909e1869fa24b7e854"
+}

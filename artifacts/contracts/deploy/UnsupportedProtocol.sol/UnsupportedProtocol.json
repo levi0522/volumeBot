@@ -1,0 +1,23 @@
+{
+  "_format": "hh3-artifact-1",
+  "contractName": "UnsupportedProtocol",
+  "sourceName": "contracts/deploy/UnsupportedProtocol.sol",
+  "abi": [
+    {
+      "inputs": [],
+      "name": "UnsupportedProtocolError",
+      "type": "error"
+    },
+    {
+      "stateMutability": "nonpayable",
+      "type": "fallback"
+    }
+  ],
+  "bytecode": "0x60808060405234601357604c908160188239f35b5f80fdfe3460125763ea3559ef60e01b5f5260045ffd5b5f80fdfea2646970667358221220c2f05f7ab11113c300ed95f34cd90b5b8b65e55f6d0bee5ba031fa4f0e7bb4a364736f6c634300081c0033",
+  "deployedBytecode": "0x3460125763ea3559ef60e01b5f5260045ffd5b5f80fdfea2646970667358221220c2f05f7ab11113c300ed95f34cd90b5b8b65e55f6d0bee5ba031fa4f0e7bb4a364736f6c634300081c0033",
+  "linkReferences": {},
+  "deployedLinkReferences": {},
+  "immutableReferences": {},
+  "inputSourceName": "project/contracts/deploy/UnsupportedProtocol.sol",
+  "buildInfoId": "solc-0_8_28-de1bfa333eb237da4de584909e1869fa24b7e854"
+}
